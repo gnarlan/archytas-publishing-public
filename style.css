@@ -1,0 +1,32 @@
+:root{--paper:#f8f5ec;--ink:#152f35;--line:#b8b8a6;--accent:#914229;--size:21px;--leading:1.76}
+html[data-tone=night]{--paper:#10292e;--ink:#f7f0dd;--line:#637679;--accent:#ffa781}
+html[data-tone=sepia]{--paper:#eee0c2;--ink:#402f21;--line:#b09b7e;--accent:#843313}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);max-width:1200px;padding:0 6%;margin:auto;font:19px/1.6 Georgia,serif}
+header,footer,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);border-bottom:none;margin:70px 0 24px}
+a{color:inherit;text-underline-offset:4px}
+a:hover,.label,summary{color:var(--accent)}
+.brand{text-decoration:none;font-size:1.24rem;letter-spacing:-.03em}
+.brand b{color:var(--accent);margin-right:10px}
+.label,footer,button,input,summary,nav{font:600 14px/1.6 system-ui,sans-serif}
+.label{font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+button,input{background:transparent;color:inherit;border:1px solid var(--line);padding:8px 13px;border-radius:4px;max-width:100%}
+button,summary{cursor:pointer}
+button:hover{border-color:var(--accent)}
+input::placeholder{color:inherit}
+.hero{display:grid;grid-template-columns:3fr 2fr;gap:4%;align-items:center;padding:60px 0;border-bottom:1px solid var(--line)}
+svg{width:100%;color:var(--accent)}
+h1,h2,h3{font-weight:400;line-height:1.09;letter-spacing:-.035em}
+h1{font-size:clamp(2.4rem,6vw,4.7rem);margin:.35em 0}
+h2{font-size:2rem}
+p{max-width:62ch}
+article{max-width:680px;margin:55px auto;overflow-wrap:anywhere}
+article p{font-size:var(--size);line-height:var(--leading);position:relative}
+.anchor{position:absolute;left:-1.2em;text-decoration:none;color:var(--accent);font-size:.8em}
+:target{outline:1px dotted var(--accent);scroll-margin:2em}
+nav{padding:20px 0;border-top:1px solid var(--line)}
+.entry{display:block;border-top:1px solid var(--line);padding:15px 0}
+[hidden]{display:none!important}
+@media(max-width:690px){.hero{display:block;padding:30px 0}.hero svg{display:block;width:55%;margin:auto}article{padding-left:1em}.bar{margin:20px 0}h2{margin:0}.brand{font-size:18px}}
